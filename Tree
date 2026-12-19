@@ -1,0 +1,16 @@
+zomato-order-intelligence/
+├── data/
+│   └── generate_data.py
+├── src/
+│   ├── part_a_data_audit.py
+│   ├── part_b_modeling.py
+│   ├── part_c_unsupervised.py
+│   ├── part_d_support_assistant.py
+│   └── part_e_monitor.py
+├── app/
+│   └── main.py
+├── reports/
+├── models/
+├── Dockerfile
+├── requirements.txt
+└── run_all.sh
